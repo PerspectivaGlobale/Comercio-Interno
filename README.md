@@ -1,1 +1,2 @@
 # Comercio-Interno
+Conforme con lo dicho precedentemente a modo de principio general, el comercio interno argentino acusa una magnitud mucho mayor que la de su comercio exterior. Las estructuras comerciales revisten las particularidades que señalaremos, derivadas de la propia estructura socioeconómica del país y fundamentalmente de la marcada concentración económica que hemos visto en otro capítulo.
